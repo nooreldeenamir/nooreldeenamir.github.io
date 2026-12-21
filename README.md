@@ -4,7 +4,7 @@ Personal technical blog: **https://nooreldeenamir.github.io/**
 
 The first collection was published on 11 November 2026. It contains a revised
 Aontu review, two engineering posts, runnable synthetic examples and a record
-of one internal workshop. It is a starting collection, not an implied history
+of one internal workshop. A post on payment callbacks was added on 21 December 2026. It is a starting collection, not an implied history
 of weekly publishing or accepted upstream contributions.
 
 ## Build the site
@@ -39,6 +39,7 @@ npm ci
 npm test
 npm run demo:sdk
 npm run demo:llm
+npm run demo:payments
 ```
 
 The Aontu package is pinned to 0.76.0. The engineering examples use Node built-ins

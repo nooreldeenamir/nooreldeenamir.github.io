@@ -7,7 +7,8 @@
   "scripts": {
     "test": "node --test test/*.test.mjs",
     "demo:sdk": "node examples/rates-demo.mjs",
-    "demo:llm": "node examples/feedback-demo.mjs"
+    "demo:llm": "node examples/feedback-demo.mjs",
+    "demo:payments": "node examples/payment-callback-demo.mjs"
   },
   "engines": { "node": ">=22" },
   "license": "MIT"
